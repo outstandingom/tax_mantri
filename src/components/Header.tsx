@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Menu, X, ChevronDown, ArrowUpRight } from 'lucide-react';
-const links = [{label:'Services',href:'#services',drop:true},{label:'GST',href:'#gst'},{label:'Income tax',href:'#income-tax'},{label:'For business',href:'#business'},{label:'Pricing',href:'#pricing'},{label:'About',href:'#about'}];
+const links = [{label:'Services',href:'#services',drop:true},{label:'GST',href:'#gst'},{label:'Income tax',href:'#income-tax'},{label:'For business',href:'#business'},{label:'Report verification',href:'#verify'},{label:'Pricing',href:'#pricing'},{label:'About',href:'#about'}];
 export default function Header() {
  const [open,setOpen] = useState(false);
  return <header className="site-header"><div className="container nav-wrap">
