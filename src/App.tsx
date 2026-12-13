@@ -3,7 +3,7 @@ import Header from './components/Header';
 import SectionHeading from './components/SectionHeading';
 import ServiceCard from './components/ServiceCard';
 import ConsultForm from './components/ConsultForm';
-import ConsultForm from './components/ConsultForm';
+
 import { services,steps,faqs } from './data/services';
 import { useState } from 'react';
 
